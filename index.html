@@ -958,7 +958,7 @@ function isReserveVehicle(value){
 }
 function vehicleIcon(value){
   const n=String(value??"").trim().replace(/号車$/,"");
-  const f=isReserveVehicle(n)?"8_yobi.webp":iconMap.get(n);
+  const f=isReserveVehicle(n)?"8_yobi.png":iconMap.get(n);
   return f?`<img class="vehicle-icon" src="${esc(f)}" alt="" onerror="this.hidden=true">`:"🚌 ";
 }
 
